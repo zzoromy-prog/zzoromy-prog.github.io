@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Privacy policy for zzoromy Auto Upload, a private YouTube uploader."><title>Privacy Policy | zzoromy Auto Upload</title><link rel="stylesheet" href="/style.css"></head>
+<body>
+<header class="site-header"><div class="wrap"><a class="brand" href="/">zzoromy</a><nav aria-label="Main navigation"><a href="/">Home</a><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms</a></nav></div></header>
+<main class="wrap">
+<p class="eyebrow">zzoromy Auto Upload</p><h1>Privacy Policy</h1>
+<p class="muted">Effective date: November 27, 2026</p>
+<p>zzoromy Auto Upload (“the application”) is a privately operated tool being developed to help the owner create and upload educational videos to the owner's <a href="https://www.youtube.com/@zzoromy">zzoromy YouTube channel</a>. This policy explains which information the software needs and how it is used. There is currently no public user registration or website login.</p>
+<h2>1. Information accessed</h2>
+<p>With the owner’s explicit authorization, the application accesses limited YouTube information through the YouTube Data API, including the authorized channel ID, channel title and the metadata of uploaded videos. This information is used to confirm that the correct channel is selected and to avoid duplicate uploads. The application also uploads video files with titles, descriptions and category/audience settings as directed by the owner.</p>
+<p>For these purposes, the app uses the Google OAuth scopes <code>https://www.googleapis.com/auth/youtube.readonly</code> and <code>https://www.googleapis.com/auth/youtube.upload</code>. It does not request the owner's Google password.</p>
+<h2>2. How information is used</h2>
+<ul>
+<li>Verify that an OAuth authorization belongs to the designated zzoromy channel before posting.</li>
+<li>Review recent upload metadata to identify previously created episodes and prevent duplicates.</li>
+<li>Publish or test-upload the owner’s chosen original educational videos, including captions and video descriptions.</li>
+<li>Maintain a record of the content identifier, publication date, video URL and publication status needed to avoid duplicate posts.</li>
+<li>Diagnose workflow errors using automated job logs. Logs can contain non-secret details such as video titles or channel IDs.</li>
+</ul>
+<h2>3. Storage, retention and security</h2>
+<p>Google OAuth client credentials and refresh tokens are stored in the owner-controlled private GitHub Actions Secrets, not in this public website. The automated workflow runs on GitHub-hosted execution infrastructure. Generated video files and diagnostic artifacts may be temporarily retained by GitHub Actions; currently configured artifacts expire after seven days. A limited publication ledger in the private code repository is retained until the owner deletes it or shuts down the workflow.</p>
+<p>Access to private code and OAuth credentials is restricted by the owner's account permissions. While reasonable precautions are used, no online service can guarantee absolute security.</p>
+<h2>4. Sharing and third-party services</h2>
+<p>The application uses Google's YouTube Data API for video upload and channel checks, and GitHub for code hosting and automation. It may retrieve public video files and attribution metadata from Wikimedia Commons, and may download open-source software models and dependencies to produce the videos. Data is processed only as needed for these operations. The operator does not sell Google user data or use it for targeted advertising.</p>
+<p>The informational site is hosted on GitHub Pages, and GitHub may process routine hosting data such as website requests under its own policies. This website has no form for collecting passwords, tokens or payment details.</p>
+<h2>5. Owner controls and deletion</h2>
+<p>The owner may revoke the application's Google/YouTube access at any time through <a href="https://myaccount.google.com/connections">Google Account connections</a>, remove the app's credentials from GitHub Actions Secrets, disable the workflow, and delete stored publication logs and artifacts. Revoking access prevents future authorized API operations but does not itself delete videos already uploaded to YouTube; those must be managed in YouTube Studio.</p>
+<h2>6. Changes and contact</h2>
+<p>We may update this policy if the app's functions or data practices change. The updated effective date will appear on this page. Questions, access requests or deletion requests can be sent to <a href="mailto:zzoromy@gmail.com">zzoromy@gmail.com</a>.</p>
+<p>This application uses YouTube API Services. By using the authorized functionality, the account holder is also subject to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> and <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+</main><footer class="wrap"><p>© 2026 zzoromy · <a href="/">Home</a> · <a href="/terms.html">Terms of Service</a></p></footer>
+</body></html>
